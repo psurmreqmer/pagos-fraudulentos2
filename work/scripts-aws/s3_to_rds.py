@@ -12,10 +12,10 @@ load_dotenv()
 
 # Configuración de entorno AWS y S3
 session = boto3.session.Session(
-    aws_access_key_id=os.getenv("ACCESS_KEY"),
-    aws_secret_access_key=os.getenv("SECRET_KEY"),
-    aws_session_token=os.getenv("SESSION_TOKEN"),
-    region_name=os.getenv("REGION")
+    aws_access_key_id=os.getenv("AWS_ACCESS_KEY_ID"),
+    aws_secret_access_key=os.getenv("AWS_SECRET_ACCESS_KEY"),
+    aws_session_token=os.getenv("AWS_SESSION_TOKEN"),
+    region_name=os.getenv("AWS_DEFAULT_REGION")
 )
 rds_client = session.client('rds')
 s3_client = session.client('s3')
